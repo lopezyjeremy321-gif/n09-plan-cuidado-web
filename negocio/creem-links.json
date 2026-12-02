@@ -1,0 +1,26 @@
+[
+  {
+    "nombre": "Website care plan · setup",
+    "precio": 150,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_6Wzq4Uqwpcn2kM5jOEYWcD"
+  },
+  {
+    "nombre": "Website care plan · Basic",
+    "precio": 79,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_5dkM2SV4eoQmEe5S8zFbfb"
+  },
+  {
+    "nombre": "Website care plan · Plus",
+    "precio": 129,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_3iSJAW8AEVgmAzKOoaiFXX"
+  },
+  {
+    "nombre": "Website care plan · Pro",
+    "precio": 199,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_qhrgKFquKDPHLj7N1HjQJ"
+  }
+]
