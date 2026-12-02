@@ -1,0 +1,44 @@
+{
+ "axe": {
+  "/care-plan/ light": [],
+  "/es/plan-de-cuidado/ light": [],
+  "/care-plan/ dark": [],
+  "/es/plan-de-cuidado/ dark": []
+ },
+ "movil_sin_scroll_horizontal /care-plan/": true,
+ "movil_sin_scroll_horizontal /es/plan-de-cuidado/": true,
+ "bitacora": [
+  [
+   "m ok",
+   "OK:\nRestauración probada en staging: 1,17 min, mismas páginas y entradas"
+  ],
+  [
+   "m ok",
+   "OK:\nActualización que rompía staging: producción no se tocó"
+  ],
+  [
+   "m ok",
+   "OK:\nActualización que rompía producción: vuelta atrás automática en 63,0 s"
+  ],
+  [
+   "m ok",
+   "OK:\nActualización normal: staging, prueba y producción (akismet 5.5→5.7.2, classic-editor 1.6.3→1.7.0)"
+  ],
+  [
+   "m mal",
+   "Revisar:\nRevisión de accesibilidad: 3 problemas encontrados (3 graves)"
+  ],
+  [
+   "m mal",
+   "Revisar:\nSeguridad pasiva: faltan 5 cabeceras, 2 archivos expuestos"
+  ]
+ ],
+ "archivos": {
+  "/muestras/informe-demo-es.pdf": true,
+  "/muestras/informe-demo-en.pdf": true,
+  "/muestras/panel.html": true,
+  "/muestras/panel.png": true,
+  "/docs/CONTRATO.md": true
+ },
+ "axe_total": 0
+}

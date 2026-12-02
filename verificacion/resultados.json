@@ -1,0 +1,44 @@
+{
+ "fecha": "2026-12-02",
+ "bitacora": [
+  [
+   "m ok",
+   "OK:\nRestauración probada en staging: 1,17 min, mismas páginas y entradas"
+  ],
+  [
+   "m ok",
+   "OK:\nActualización que rompía staging: producción no se tocó"
+  ],
+  [
+   "m ok",
+   "OK:\nActualización que rompía producción: vuelta atrás automática en 63,0 s"
+  ],
+  [
+   "m ok",
+   "OK:\nActualización normal: staging, prueba y producción (akismet 5.5→5.7.2, classic-editor 1.6.3→1.7.0)"
+  ],
+  [
+   "m mal",
+   "Revisar:\nRevisión de accesibilidad: 3 problemas encontrados (3 graves)"
+  ],
+  [
+   "m mal",
+   "Revisar:\nSeguridad pasiva: faltan 5 cabeceras, 2 archivos expuestos"
+  ]
+ ],
+ "axe_violaciones_total": 0,
+ "paginas_x_modos": 4,
+ "movil_sin_scroll_horizontal": true,
+ "pruebas": {
+  "ejecutadas": 5,
+  "ok": true,
+  "saltadas": 0
+ },
+ "criterios": {
+  "bitacora_6_entradas_reales": true,
+  "muestras_y_contrato_servidos": true,
+  "axe_0": true,
+  "movil_ok": true,
+  "pruebas_ok": true
+ }
+}

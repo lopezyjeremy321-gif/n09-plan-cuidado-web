@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://n09-plan-cuidado-web.vercel.app/sitemap.xml
