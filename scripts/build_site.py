@@ -106,6 +106,16 @@ def page(lang: str, r: dict) -> str:
 </main><footer class="wrap"><p>{t["foot"]} · <a href="{REPO}">GitHub</a></p></footer></body></html>"""
 
 
+
+def _panel_sin_inline(origen, destino, css, href):
+    """Copia el panel moviendo su <style> a un .css: la CSP del sitio (style-src 'self') bloquea estilos en línea."""
+    import re as _re
+    html = origen.read_text(encoding="utf-8")
+    bloques = _re.findall(r"<style[^>]*>(.*?)</style>", html, _re.S)
+    css.write_text("\n".join(bloques), encoding="utf-8")
+    html = _re.sub(r"<style[^>]*>.*?</style>", "", html, flags=_re.S).replace("</head>", f'<link rel="stylesheet" href="{href}"></head>', 1)
+    destino.write_text(html, encoding="utf-8")
+
 def main():
     r = json.loads((PP26 / "verificacion" / "resultados.json").read_text(encoding="utf-8"))
     if SITE.exists():
@@ -118,7 +128,7 @@ def main():
     shutil.copy(ROOT / "negocio" / "CONTRATO.md", SITE / "docs" / "CONTRATO.md")
     for l in ("es", "en"):
         shutil.copy(PP26 / "informes" / f"informe-demo-{l}.pdf", SITE / "muestras" / f"informe-demo-{l}.pdf")
-    shutil.copy(PP26 / "panel" / "index.html", SITE / "muestras" / "panel.html")
+    _panel_sin_inline(PP26 / "panel" / "index.html", SITE / "muestras" / "panel.html", SITE / "muestras" / "panel.css", "/muestras/panel.css")
     shutil.copy(PP26 / "docs" / "capturas" / "panel.png", SITE / "muestras" / "panel.png")
     if (ROOT / "web" / "og.png").exists():
         shutil.copy(ROOT / "web" / "og.png", SITE / "og.png")
