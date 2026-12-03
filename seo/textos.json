@@ -1,0 +1,22 @@
+{
+  "/care-plan/": {
+    "title": "Website care plan with accessibility monitoring, US$79/mo",
+    "description": "Monthly website care plan: daily backups with tested restores, staging updates with rollback, weekly axe WCAG 2.2 AA scans and an EN/ES report. From US$79."
+  },
+  "/": {
+    "title": "Website care plan with accessibility monitoring, US$79/mo",
+    "description": "Monthly website care plan: daily backups with tested restores, staging updates with rollback, weekly axe WCAG 2.2 AA scans and an EN/ES report. From US$79."
+  },
+  "/es/plan-de-cuidado/": {
+    "title": "Plan de mantenimiento web con accesibilidad, desde US$79/mes",
+    "description": "Plan mensual de cuidado web: copias diarias con restauración probada, actualizaciones en staging con vuelta atrás, revisión axe semanal e informe."
+  },
+  "/es/": {
+    "title": "Plan de mantenimiento web con accesibilidad, desde US$79/mes",
+    "description": "Plan mensual de cuidado web: copias diarias con restauración probada, actualizaciones en staging con vuelta atrás, revisión axe semanal e informe."
+  },
+  "/muestras/panel.html": {
+    "title": "Panel multi-sitio de mantenimiento web (muestra)",
+    "description": "Muestra del panel del plan de cuidado: disponibilidad, TLS, restauración probada, actualizaciones, axe, seguridad pasiva y DMARC de cada sitio."
+  }
+}
