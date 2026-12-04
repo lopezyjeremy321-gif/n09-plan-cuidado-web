@@ -23,11 +23,11 @@ CAL = "https://cal.com/viralclip-studio/15min"
 E = html.escape
 
 T = {
-    "en": {"path": "/care-plan/", "other": "/es/plan-de-cuidado/", "ol": "Español", "title": "Website care plan with accessibility and security monitoring",
-           "desc": "A monthly website care plan that also watches accessibility: tested backups, updates in staging with automatic rollback, uptime and TLS checks, weekly axe scans, passive security and DMARC checks, and a plain-language report in English or Spanish.",
+    "en": {"path": "/care-plan/", "other": "/es/plan-de-cuidado/", "ol": "Español", "title": "Website care plan with accessibility monitoring | Jeiperd",
+           "desc": "Website care plan from US$79/month: daily backups with tested restores, staging updates with rollback, weekly axe scans and an EN/ES report. See the plans.",
            "skip": "Skip to content", "tag": "N9 · Care plan", "reg": "Backups · updates · accessibility · security",
-           "h1": "Your site keeps working, keeps being accessible, and you get a report you can read.",
-           "hero": "After an accessibility audit or a security fix, the hard part is keeping it that way: every plugin or theme update can undo it. I back up daily and test the restore every month, update in a copy first with automatic rollback, and check accessibility and security every week. In English or Spanish.",
+           "h1": "Website care plan: backups, updates, accessibility and security checks",
+           "hero": "Your site keeps working, keeps being accessible, and you get a report you can read. After an accessibility audit or a security fix, the hard part is keeping it that way: every plugin or theme update can undo it. I back up daily and test the restore every month, update in a copy first with automatic rollback, and check accessibility and security every week. In English or Spanish.",
            "cta": "See the plans", "cta2": "Book 15 minutes",
            "bit_h": "Last real cycle on the demo site", "bit_n": "Demo WordPress site “Clínica Veterinaria Sosúa (demo)”, run on {f}.",
            "bit": {"rest": "Restore tested in staging: {m} min, same pages and posts", "fs": "Update that broke staging: production was not touched", "fp": "Update that broke production: rolled back automatically in {s} s",
@@ -42,11 +42,11 @@ T = {
                                          ("Where are the backups?", "Outside your web server, encrypted, for 30 days. You can ask for any of them."),
                                          ("What if my site goes down at night?", "There's no 24/7 coverage, and I say so up front. Alerts are handled from 08:00 (UTC-4) on business days; Pro answers within 8 working hours.")],
            "foot": "Jeremy López · Jeiperd Solutions · Dominican Republic (UTC-4)"},
-    "es": {"path": "/es/plan-de-cuidado/", "other": "/care-plan/", "ol": "English", "title": "Plan de cuidado web con monitoreo de accesibilidad y seguridad",
-           "desc": "Un plan mensual de cuidado web que también vigila la accesibilidad: copias con restauración probada, actualizaciones en staging con vuelta atrás automática, disponibilidad y TLS, revisión semanal con axe, revisión pasiva de seguridad y DMARC, e informe en lenguaje claro en español o inglés.",
+    "es": {"path": "/es/plan-de-cuidado/", "other": "/care-plan/", "ol": "English", "title": "Plan de mantenimiento web con accesibilidad | Jeiperd",
+           "desc": "Plan de mantenimiento web desde US$79/mes: copias con restauración probada, actualizaciones en staging, revisión axe semanal e informe. Vea los planes.",
            "skip": "Saltar al contenido", "tag": "N9 · Plan de cuidado", "reg": "Copias · actualizaciones · accesibilidad · seguridad",
-           "h1": "Su web sigue funcionando, sigue siendo accesible, y recibe un informe que se entiende.",
-           "hero": "Después de una auditoría de accesibilidad o un arreglo de seguridad, lo difícil es que siga así: cada actualización de un plugin o del tema puede deshacerlo. Hago copias diarias y pruebo la restauración cada mes, actualizo primero en una copia con vuelta atrás automática, y reviso accesibilidad y seguridad cada semana. En español o inglés.",
+           "h1": "Plan de mantenimiento web: copias, actualizaciones, accesibilidad y seguridad",
+           "hero": "Su web sigue funcionando, sigue siendo accesible, y recibe un informe que se entiende. Después de una auditoría de accesibilidad o un arreglo de seguridad, lo difícil es que siga así: cada actualización de un plugin o del tema puede deshacerlo. Hago copias diarias y pruebo la restauración cada mes, actualizo primero en una copia con vuelta atrás automática, y reviso accesibilidad y seguridad cada semana. En español o inglés.",
            "cta": "Ver los planes", "cta2": "Agenda 15 minutos",
            "bit_h": "Último ciclo real del sitio demo", "bit_n": "Sitio WordPress de demostración «Clínica Veterinaria Sosúa (demo)», ejecutado el {f}.",
            "bit": {"rest": "Restauración probada en staging: {m} min, mismas páginas y entradas", "fs": "Actualización que rompía staging: producción no se tocó", "fp": "Actualización que rompía producción: vuelta atrás automática en {s} s",
@@ -92,8 +92,8 @@ def page(lang: str, r: dict) -> str:
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
 <body><a class="skip" href="#main">{t["skip"]}</a>
 <header class="hallmark"><div class="bar"><span class="tag">{t["tag"]}</span><a href="{t["other"]}" hreflang="{"es" if lang == "en" else "en"}" lang="{"es" if lang == "en" else "en"}">{t["ol"]}</a></div>
-<div class="hero"><div><p class="registro">{t["reg"]}</p><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p>
-<p class="acciones"><a class="cta" href="#planes">{t["cta"]}</a><a class="cta sec" href="{CAL}">{t["cta2"]}</a></p></div>{bitacora(lang, t, r)}</div></header>
+<div class="hero"><div><h1>{E(t["h1"])}</h1><p>{E(t["hero"])}</p>
+<p class="acciones"><a class="cta" href="#planes">{t["cta"]}</a><a href="{CAL}">{t["cta2"]}</a></p></div>{bitacora(lang, t, r)}</div></header>
 <main id="main" class="wrap">
 <section aria-labelledby="h-como"><h2 id="h-como">{t["como_h"]}</h2><ol class="pasos">{"".join(f"<li>{E(x)}</li>" for x in t["como"])}</ol></section>
 <section id="planes" aria-labelledby="h-planes"><h2 id="h-planes">{t["planes_h"]}</h2><div class="planes">{planes}</div><p>{E(t["montaje"])}</p></section>

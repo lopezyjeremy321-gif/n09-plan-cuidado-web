@@ -1,10 +1,10 @@
-# Website care plan with accessibility monitoring, US$79/mo
+# Website care plan with accessibility monitoring
 
-> Monthly website care plan: daily backups with tested restores, staging updates with rollback, weekly axe WCAG 2.2 AA scans and an EN/ES report. From US$79.
+> Website care plan from US$79/month: daily backups with tested restores, staging updates with rollback, weekly axe scans and an EN/ES report. See the plans.
 
 ## Pages
-- [Website care plan with accessibility monitoring, US$79/mo](https://n09-plan-cuidado-web.vercel.app/care-plan/): Monthly website care plan: daily backups with tested restores, staging updates with rollback, weekly axe WCAG 2.2 AA scans and an EN/ES report. From US$79.
-- [Plan de mantenimiento web con accesibilidad, desde US$79/mes](https://n09-plan-cuidado-web.vercel.app/es/plan-de-cuidado/): Plan mensual de cuidado web: copias diarias con restauración probada, actualizaciones en staging con vuelta atrás, revisión axe semanal e informe.
+- [Website care plan with accessibility monitoring | Jeiperd](https://n09-plan-cuidado-web.vercel.app/care-plan/): Website care plan from US$79/month: daily backups with tested restores, staging updates with rollback, weekly axe scans and an EN/ES report. See the plans.
+- [Plan de mantenimiento web con accesibilidad | Jeiperd](https://n09-plan-cuidado-web.vercel.app/es/plan-de-cuidado/): Plan de mantenimiento web desde US$79/mes: copias con restauración probada, actualizaciones en staging, revisión axe semanal e informe. Vea los planes.
 
 ## About
 - Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/

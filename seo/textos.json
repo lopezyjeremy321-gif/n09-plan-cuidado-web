@@ -1,19 +1,19 @@
 {
   "/care-plan/": {
-    "title": "Website care plan with accessibility monitoring, US$79/mo",
-    "description": "Monthly website care plan: daily backups with tested restores, staging updates with rollback, weekly axe WCAG 2.2 AA scans and an EN/ES report. From US$79."
+    "title": "Website care plan with accessibility monitoring | Jeiperd",
+    "description": "Website care plan from US$79/month: daily backups with tested restores, staging updates with rollback, weekly axe scans and an EN/ES report. See the plans."
   },
   "/": {
-    "title": "Website care plan with accessibility monitoring, US$79/mo",
-    "description": "Monthly website care plan: daily backups with tested restores, staging updates with rollback, weekly axe WCAG 2.2 AA scans and an EN/ES report. From US$79."
+    "title": "Website care plan with accessibility monitoring | Jeiperd",
+    "description": "Website care plan from US$79/month: daily backups with tested restores, staging updates with rollback, weekly axe scans and an EN/ES report. See the plans."
   },
   "/es/plan-de-cuidado/": {
-    "title": "Plan de mantenimiento web con accesibilidad, desde US$79/mes",
-    "description": "Plan mensual de cuidado web: copias diarias con restauración probada, actualizaciones en staging con vuelta atrás, revisión axe semanal e informe."
+    "title": "Plan de mantenimiento web con accesibilidad | Jeiperd",
+    "description": "Plan de mantenimiento web desde US$79/mes: copias con restauración probada, actualizaciones en staging, revisión axe semanal e informe. Vea los planes."
   },
   "/es/": {
-    "title": "Plan de mantenimiento web con accesibilidad, desde US$79/mes",
-    "description": "Plan mensual de cuidado web: copias diarias con restauración probada, actualizaciones en staging con vuelta atrás, revisión axe semanal e informe."
+    "title": "Plan de mantenimiento web con accesibilidad | Jeiperd",
+    "description": "Plan de mantenimiento web desde US$79/mes: copias con restauración probada, actualizaciones en staging, revisión axe semanal e informe. Vea los planes."
   },
   "/muestras/panel.html": {
     "title": "Panel multi-sitio de mantenimiento web (muestra)",
